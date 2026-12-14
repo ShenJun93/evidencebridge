@@ -1,0 +1,78 @@
+{
+  "brand": "EvidenceBridge climate source B",
+  "networks": [
+    {
+      "name": "publisher_b",
+      "front_man": "publisher_b_assistant",
+      "hocon": "./publisher_b.network.json",
+      "description": "Read an attributed dataset snapshot.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Read the dataset record.",
+        "Ask the partner for its dataset record.",
+        "Explain the last approved comparison."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://evidencebridge-free-inference.nvhoa1691993.workers.dev/v1",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://evidencebridge-climate-a.pages.dev"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Only the paired public demo origin; read only; visitor consent."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "publisher_b",
+    "front_man": "publisher_b_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "publisher_b",
+        "front_man": "publisher_b_assistant",
+        "aliases": [
+          "publisher_b",
+          "publisher_b_assistant"
+        ],
+        "url": "publisher_b"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_record",
+      "get_comparison"
+    ]
+  }
+}

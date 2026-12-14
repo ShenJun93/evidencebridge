@@ -1,0 +1,37 @@
+{
+  "name": "evidencebridge-free-inference",
+  "main": "p28-gateway.mjs",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "preview_urls": false,
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "BUDGET",
+        "class_name": "DailyBudget"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "DailyBudget"
+      ]
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "TURNSTILE_SITEKEY": "REPLACE_WITH_PUBLIC_SITEKEY"
+  },
+  "secrets": {
+    "required": [
+      "TURNSTILE_SECRET"
+    ]
+  }
+}

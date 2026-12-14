@@ -1,0 +1,137 @@
+{
+  "status": "incompatible",
+  "unknown": [],
+  "conflicts": [
+    {
+      "field": "method",
+      "left": "NASA GISTEMP analysis",
+      "right": "NOAA global temperature analysis"
+    },
+    {
+      "field": "baseline",
+      "left": "1951-1980",
+      "right": "1901-2000"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "NASA GISTEMP",
+      "source": "https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/",
+      "value": 1.28,
+      "metadata": {
+        "indicator": "global_surface_temperature_anomaly",
+        "geography": "global land and ocean",
+        "period": "2024",
+        "unit": "degC anomaly",
+        "method": "NASA GISTEMP analysis",
+        "revision": "2024 annual report snapshot",
+        "baseline": "1951-1980"
+      }
+    },
+    {
+      "publisher": "NOAA NCEI",
+      "source": "https://www.noaa.gov/news/2024-was-worlds-warmest-year-on-record",
+      "value": 1.29,
+      "metadata": {
+        "indicator": "global_surface_temperature_anomaly",
+        "geography": "global land and ocean",
+        "period": "2024",
+        "unit": "degC anomaly",
+        "method": "NOAA global temperature analysis",
+        "revision": "2024 annual report snapshot",
+        "baseline": "1901-2000"
+      }
+    }
+  ],
+  "difference": null,
+  "claim": "Direct comparison of declared metadata only; does not establish accuracy or source independence.",
+  "alignment": {
+    "status": "reference_aligned",
+    "references": [
+      {
+        "baseline": "1850-1900",
+        "values": [
+          {
+            "publisher": "NASA GISTEMP",
+            "value": 1.47,
+            "source": "https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/",
+            "approximate": true,
+            "kind": "published_estimate"
+          },
+          {
+            "publisher": "NOAA NCEI",
+            "value": 1.46,
+            "source": "https://www.noaa.gov/news/2024-was-worlds-warmest-year-on-record",
+            "approximate": false,
+            "kind": "published_estimate"
+          }
+        ],
+        "difference": null
+      }
+    ],
+    "difference": null,
+    "reason": "Published values share a reference period. Method and revision equivalence are not established; no subtraction or conversion is performed."
+  },
+  "receiptVersion": "evidencebridge/1",
+  "inputs": [
+    {
+      "publisher": "NASA GISTEMP",
+      "source": "https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/",
+      "indicator": "global_surface_temperature_anomaly",
+      "geography": "global land and ocean",
+      "period": "2024",
+      "unit": "degC anomaly",
+      "method": "NASA GISTEMP analysis",
+      "revision": "2024 annual report snapshot",
+      "baseline": "1951-1980",
+      "value": 1.28,
+      "synthetic": false,
+      "recordKind": "published_report_snapshot",
+      "references": [
+        {
+          "indicator": "global_surface_temperature_anomaly",
+          "geography": "global land and ocean",
+          "period": "2024",
+          "unit": "degC anomaly",
+          "method": "NASA GISTEMP analysis",
+          "revision": "2024 annual report snapshot",
+          "baseline": "1850-1900",
+          "value": 1.47,
+          "source": "https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/",
+          "kind": "published_estimate",
+          "approximate": true
+        }
+      ]
+    },
+    {
+      "publisher": "NOAA NCEI",
+      "source": "https://www.noaa.gov/news/2024-was-worlds-warmest-year-on-record",
+      "indicator": "global_surface_temperature_anomaly",
+      "geography": "global land and ocean",
+      "period": "2024",
+      "unit": "degC anomaly",
+      "method": "NOAA global temperature analysis",
+      "revision": "2024 annual report snapshot",
+      "baseline": "1901-2000",
+      "value": 1.29,
+      "synthetic": false,
+      "recordKind": "published_report_snapshot",
+      "references": [
+        {
+          "indicator": "global_surface_temperature_anomaly",
+          "geography": "global land and ocean",
+          "period": "2024",
+          "unit": "degC anomaly",
+          "method": "NOAA global temperature analysis",
+          "revision": "2024 annual report snapshot",
+          "baseline": "1850-1900",
+          "value": 1.46,
+          "source": "https://www.noaa.gov/news/2024-was-worlds-warmest-year-on-record",
+          "kind": "published_estimate",
+          "approximate": false
+        }
+      ]
+    }
+  ],
+  "synthetic": false
+}

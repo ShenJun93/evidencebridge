@@ -1,0 +1,11 @@
+{
+  "name": "evidencebridge",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test compare.test.mjs climate.test.mjs reference-evidence.test.mjs evidence-projection.test.mjs p21-gateway.test.mjs p28-admission.test.mjs"
+  }
+}

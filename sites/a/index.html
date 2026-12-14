@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvidenceBridge | NASA GISTEMP</title>
+<link rel="stylesheet" href="assistant.css"><link rel="stylesheet" href="evidence.css"><link rel="stylesheet" href="experience.css">
+<script type="module" src="chat-session.js"></script><script type="module" src="site.js"></script><script type="module" src="compare-ui.js"></script><script type="module" src="experience.js"></script>
+</head><body>
+<header class="eb-hero"><p class="eb-eyebrow">EVIDENCEBRIDGE / PUBLIC DATA LAB</p><h1>Same climate. Different baselines.</h1><p class="eb-lead">A read-only agentic web demonstration that distinguishes comparable measurements from superficially similar numbers.</p>
+<div class="eb-meta"><span>2024 report snapshots</span><span>Consent before peer reads</span><span>No account required</span></div></header>
+<section class="eb-local" aria-labelledby="local-title"><p class="eb-eyebrow">CURRENT PUBLISHER</p><h2 id="local-title">NASA GISTEMP</h2><div class="eb-metrics"><div><p>Original published anomaly</p><strong>1.28 &deg;C</strong><small>Baseline 1951-1980</small></div><div><p>Separately published reference</p><strong>approximately 1.47 &deg;C</strong><small>Baseline 1850-1900</small></div></div>
+<p><a href="https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/" target="_blank" rel="noopener noreferrer">Read the original agency report</a>. Independent prototype; not operated or endorsed by NASA or NOAA. Manually transcribed, not a live feed.</p></section>
+<div id="compare-anchor"></div>
+<details class="eb-raw"><summary>Inspect this publisher's raw record (JSON)</summary><pre id="record"></pre></details>
+<section class="assistant"><p class="eb-eyebrow">OPTIONAL AI EXPLORATION</p><h2>Ask this publisher</h2><p>Chat uses a limited free Cloudflare Workers AI allowance. The agent selects read-only tools; displayed answers are generated from successful evidence receipts, not model prose. Do not enter personal data.</p>
+<p class="eb-callout">If free chat is unavailable, the comparison above still works without an AI key. The daily allowance resets at 00:00 UTC. Optional own-key model settings remain available.</p>
+<div class="eb-callout"><button type="button" id="eb-enable-chat">Enable free chat</button><p id="eb-chat-status" role="status">One verification enables a short chat session. No account or API key required.</p><div id="eb-verification"></div></div><div id="eb-questions" aria-label="Example questions"><button data-query="Read this publisher's attributed record.">Read this record</button><button data-query="Ask the paired publisher for its attributed public climate record.">Ask NOAA NCEI</button><button data-query="Use website_get_comparison to explain the approved comparison receipt.">Explain approved comparison</button></div>
+<p role="status" id="assistant-status">Loading runtime...</p><div id="agent-app"><div data-ns-slot="header"></div><div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div><div data-ns-slot="settings"></div></div>
+<details class="eb-raw"><summary>How the evidence boundary works</summary><p>Agent planning can be wrong. The visible result is projected from successful registered read actions. Comparison requires a visitor-approved receipt and checks replay consistency, not source authenticity or statistical independence. Developer traces may contain unverified model output.</p></details></section>
+<footer>EvidenceBridge &middot; Open Agentic Web proof of concept &middot; Published-report snapshots</footer></body></html>

@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {compare} from './compare.mjs';
+import {climateRecords as c} from './climate-records.mjs';
+import {saveComparison,readComparison} from './comparison-receipt.mjs';
+test('2024 reports: baseline mismatch suppresses subtraction',()=>{const r=compare(c.a,c.b);assert.equal(r.status,'incompatible');assert.equal(r.difference,null);assert.ok(r.conflicts.some(x=>x.field==='baseline'&&x.left==='1951-1980'&&x.right==='1901-2000'));assert.equal(r.sources[0].source,c.a.source)});
+test('baseline mandatory for anomaly',()=>{const b={...c.a,publisher:'Other',source:c.b.source,baseline:'unknown'};const r=compare(c.a,b);assert.equal(r.status,'unverified');assert.equal(r.difference,null)});
+test('same baseline does not erase method difference',()=>{assert.equal(compare(c.a,{...c.b,baseline:c.a.baseline}).status,'incompatible')});
+test('numeric overflow abstains',()=>{const a={...c.a,value:Number.MAX_VALUE};const b={...c.a,publisher:'Other',value:-Number.MAX_VALUE};assert.equal(compare(a,b).status,'unverified')});
+test('comparison receipt isolated, no fake data before approval',()=>{assert.equal(readComparison().status,'not_run');const r=compare(c.a,c.b);saveComparison(r);const x=readComparison();x.status='altered';assert.equal(readComparison().status,'incompatible');saveComparison({status:'cancelled',difference:null});assert.equal(readComparison().status,'cancelled')});

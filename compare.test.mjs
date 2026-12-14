@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {compare} from './compare.mjs';
+const a={publisher:'Demo A',source:'https://a.example/data',indicator:'rainfall',geography:'demo region',period:'2026-01',unit:'mm',method:'station mean',revision:'v1',value:12};
+const b={...a,publisher:'Demo B',source:'https://b.example/data',value:15};
+test('matching metadata',()=>{const r=compare(a,b);assert.equal(r.status,'comparable');assert.equal(r.difference,-3)});
+for(const field of ['indicator','geography','period','unit','method','revision'])test('reject mismatched '+field,()=>{const r=compare(a,{...b,[field]:'different'});assert.equal(r.status,'incompatible');assert.equal(r.difference,null)});
+test('unknown method',()=>assert.equal(compare(a,{...b,method:'unknown'}).status,'unverified'));
+test('missing provenance',()=>assert.equal(compare(a,{...b,source:null}).status,'unverified'));
+test('same publisher',()=>assert.equal(compare(a,{...b,publisher:a.publisher}).status,'unverified'));
+test('invalid numeric data',()=>assert.equal(compare(a,{...b,value:Infinity}).status,'unverified'));
+test('no false comparison on null input',()=>assert.equal(compare(a,null).status,'unverified'));

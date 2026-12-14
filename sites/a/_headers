@@ -1,0 +1,22 @@
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+/publisher_a.network.json
+  Access-Control-Allow-Origin: *
+/links.json
+  Access-Control-Allow-Origin: *
+/agent-mcp.json
+  Access-Control-Allow-Origin: *
+/.well-known/nsdeploy.json
+  Access-Control-Allow-Origin: *
+/.well-known/nsdeploy-agent.json
+  Access-Control-Allow-Origin: *
+/runtime/sandbox-worker.js
+  Content-Security-Policy: default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; frame-src https://evidencebridge-climate-b.pages.dev https://evidencebridge-free-inference.nvhoa1691993.workers.dev; connect-src 'self' https://evidencebridge-climate-b.pages.dev https://evidencebridge-free-inference.nvhoa1691993.workers.dev https://openrouter.ai https://api.groq.com https://api.otari.ai
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+/index.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; frame-src https://evidencebridge-climate-b.pages.dev https://evidencebridge-free-inference.nvhoa1691993.workers.dev; connect-src 'self' https://evidencebridge-climate-b.pages.dev https://evidencebridge-free-inference.nvhoa1691993.workers.dev https://openrouter.ai https://api.groq.com https://api.otari.ai
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer

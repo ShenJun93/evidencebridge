@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{max-width:1020px;margin:0 auto;padding:clamp(14px,4vw,36px);font:16px/1.55 system-ui,sans-serif}
+h1,h2,h3,h4,p{margin:0 0 12px}h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.08;letter-spacing:-.045em;max-width:18ch}
+h2{font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.25}p{overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#eef2f6;padding:16px;color:#172638}
+.eb-hero{padding:clamp(20px,4vw,38px);border-radius:18px;background:#172f46;color:#fff}
+.eb-eyebrow{font-size:.72rem;font-weight:750;letter-spacing:.13em;color:#55718a}.eb-hero .eb-eyebrow{color:#b8d8ec}
+.eb-lead{max-width:64ch;color:#dce9f4}.eb-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.eb-meta span{border:1px solid #71899d;border-radius:8px;padding:5px 9px;font-size:.78rem}
+.eb-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.eb-metrics>div{border:1px solid #dbe2ea;border-radius:12px;padding:16px;background:#f5f8fb}.eb-metrics p{font-size:.85rem;color:#405b73;margin-bottom:4px}.eb-metrics strong{display:block;font-size:clamp(1.35rem,4vw,2rem);letter-spacing:-.035em}.eb-metrics small{display:block;color:#405b73}
+.eb-raw{padding:12px 16px;border:1px solid #dbe2ea;border-radius:10px;background:#fff;margin:12px 0}.eb-raw summary{font-size:.9rem}
+.eb-callout{border-left:3px solid #52758c;background:#eff5fa;padding:10px 14px;color:#314b60}
+#eb-questions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}#eb-questions button{font:inherit;font-size:.85rem;background:#fff;color:#174d78;border:1px solid #7595b0;border-radius:8px;padding:8px 12px;cursor:pointer}
+#eb-questions button:hover{background:#eaf1f7}#assistant-status{font-size:.85rem;color:#425b6e}
+#agent-app .ns-msg,#agent-app .ns-msg a{overflow-wrap:anywhere;max-width:100%}
+#agent-app .ns-msg.bot{max-width:94%}#agent-app.ns-composed-app [data-ns-slot=chat]{height:580px}
+footer{font-size:.8rem;color:#405b73;padding:12px 0}
+@media(max-width:480px){.eb-metrics{grid-template-columns:1fr}.eb-metrics>div{padding:12px}#agent-app.ns-composed-app [data-ns-slot=chat]{height:510px}.eb-meta{gap:5px}}
+
+#eb-enable-chat{font:inherit;background:#193c58;color:#fff;border:0;border-radius:8px;padding:9px 14px;cursor:pointer}#eb-chat-status{font-size:.85rem;margin:8px 0 0}#eb-verification iframe{width:100%;height:170px;border:0;display:block;margin-top:10px;background:white;border-radius:8px}

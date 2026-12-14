@@ -1,0 +1,92 @@
+{
+  "scope": "Manually transcribed and mapped from primary sources checked 2026-12-14. Archived values, not current estimates. Expected labels specified before execution; not independently adjudicated.",
+  "cases": [
+    {
+      "id": "cpi-vs-pce",
+      "a": {
+        "publisher": "BLS",
+        "source": "https://www.bls.gov/news.release/archives/cpi_01152025.htm",
+        "indicator": "CPI-U all items",
+        "geography": "US city average",
+        "period": "2023-12 to 2024-12",
+        "unit": "percent change",
+        "method": "12-month change, not seasonally adjusted",
+        "revision": "2025-01-15 release",
+        "value": 2.9,
+        "synthetic": false
+      },
+      "b": {
+        "publisher": "BEA",
+        "source": "https://www.bea.gov/news/2025/personal-income-and-outlays-december-2024",
+        "indicator": "PCE price index",
+        "geography": "United States",
+        "period": "2023-12 to 2024-12",
+        "unit": "percent change",
+        "method": "PCE price index year-over-year",
+        "revision": "2025-01-31 release",
+        "value": 2.6,
+        "synthetic": false
+      },
+      "expected": "incompatible",
+      "reason": "Different price indices and population coverage; not interchangeable."
+    },
+    {
+      "id": "monthly-vs-annual-cpi",
+      "a": {
+        "publisher": "BLS",
+        "source": "https://www.bls.gov/news.release/archives/cpi_01152025.htm",
+        "indicator": "CPI-U all items",
+        "geography": "US city average",
+        "period": "2023-12 to 2024-12",
+        "unit": "percent change",
+        "method": "12-month change, not seasonally adjusted",
+        "revision": "2025-01-15 release",
+        "value": 2.9,
+        "synthetic": false
+      },
+      "b": {
+        "publisher": "BLS",
+        "source": "https://www.bls.gov/news.release/archives/cpi_01152025.htm",
+        "indicator": "CPI-U all items",
+        "geography": "US city average",
+        "period": "2024-11 to 2024-12",
+        "unit": "percent change",
+        "method": "1-month change, seasonally adjusted",
+        "revision": "2025-01-15 release",
+        "value": 0.4,
+        "synthetic": false
+      },
+      "expected": "incompatible",
+      "reason": "Different time horizon and seasonal adjustment."
+    },
+    {
+      "id": "resident-vs-apportionment-count",
+      "a": {
+        "publisher": "U.S. Census Bureau",
+        "source": "https://www.census.gov/library/stories/2021/04/2020-census-data-release.html",
+        "indicator": "resident population",
+        "geography": "50 states and District of Columbia",
+        "period": "2020-04-01",
+        "unit": "persons",
+        "method": "2020 Census resident population",
+        "revision": "2021-04-26 release",
+        "value": 331449281,
+        "synthetic": false
+      },
+      "b": {
+        "publisher": "U.S. Census Bureau",
+        "source": "https://www.census.gov/library/stories/2021/04/2020-census-data-release.html",
+        "indicator": "apportionment population",
+        "geography": "50 states including allocated overseas population",
+        "period": "2020-04-01",
+        "unit": "persons",
+        "method": "2020 Census congressional apportionment population",
+        "revision": "2021-04-26 release",
+        "value": 331108434,
+        "synthetic": false
+      },
+      "expected": "incompatible",
+      "reason": "Population definitions and geographic coverage differ despite same reference date."
+    }
+  ]
+}

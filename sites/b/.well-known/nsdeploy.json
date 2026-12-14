@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "publisher_b",
+      "front_man": "publisher_b_assistant",
+      "aliases": [
+        "publisher_b",
+        "publisher_b_assistant"
+      ],
+      "url": "publisher_b"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

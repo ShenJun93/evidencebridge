@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "publisher_b"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
